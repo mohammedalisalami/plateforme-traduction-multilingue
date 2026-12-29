@@ -1,0 +1,14 @@
+fastapi
+uvicorn
+PyJWT
+langdetect
+python-multipart
+streamlit
+pandas
+requests
+httpx
+pytest
+torch
+transformers>=4.40,<5
+sentencepiece
+sacremoses

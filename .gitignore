@@ -1,0 +1,17 @@
+# Secrets et données locales
+.env
+*.db
+
+# Environnement Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Sorties générées
+traductions_a_noter.csv
+
+# Éditeurs
+.vscode/
+.idea/

@@ -1,0 +1,61 @@
+texte,langue,sentiment
+"Merci beaucoup, le service était excellent et très rapide.",fr,positif
+"Je suis très satisfait de ma commande, bravo à toute l'équipe.",fr,positif
+Votre conseiller m'a aidé avec beaucoup de gentillesse.,fr,positif
+"Produit de très bonne qualité, je recommande.",fr,positif
+"La livraison est arrivée en avance, c'est parfait.",fr,positif
+Je voudrais connaître les horaires d'ouverture de votre magasin.,fr,neutre
+Pouvez-vous m'envoyer la facture du mois dernier ?,fr,neutre
+J'ai passé une commande mardi après-midi.,fr,neutre
+Est-ce que ce modèle existe en couleur bleue ?,fr,neutre
+Je souhaite modifier mon adresse de livraison.,fr,neutre
+"Ma commande n'est toujours pas arrivée, c'est inadmissible.",fr,negatif
+"J'ai été débité deux fois, je demande un remboursement immédiatement.",fr,negatif
+Le produit est cassé et personne ne répond à mes appels.,fr,negatif
+"Très déçu par la qualité, je ne commanderai plus chez vous.",fr,negatif
+"Mon compte est bloqué depuis une semaine, c'est urgent.",fr,negatif
+"Thank you so much, the support team was fantastic.",en,positif
+"I love this product, it works perfectly.",en,positif
+"Great experience, my package arrived early.",en,positif
+Your agent was very kind and solved everything.,en,positif
+"Excellent quality, I will definitely order again.",en,positif
+Could you tell me the opening hours of your store?,en,neutre
+Please send me the invoice for last month.,en,neutre
+I placed an order on Tuesday afternoon.,en,neutre
+Is this model available in blue?,en,neutre
+I would like to change my delivery address.,en,neutre
+"My order still has not arrived, this is unacceptable.",en,negatif
+I was charged twice and I want a refund immediately.,en,negatif
+The item is broken and nobody answers the phone.,en,negatif
+"Very disappointed with the quality, never again.",en,negatif
+"My account has been blocked for a week, this is urgent.",en,negatif
+شكرا جزيلا، كانت الخدمة ممتازة وسريعة.,ar,positif
+أنا راض جدا عن طلبي، أحسنتم.,ar,positif
+المنتج ذو جودة عالية وأنصح به.,ar,positif
+الموظف ساعدني بلطف كبير.,ar,positif
+وصل الطرد قبل الموعد، هذا رائع.,ar,positif
+أود معرفة أوقات عمل المتجر.,ar,neutre
+هل يمكنكم إرسال فاتورة الشهر الماضي؟,ar,neutre
+قمت بطلب يوم الثلاثاء.,ar,neutre
+هل هذا الطراز متوفر باللون الأزرق؟,ar,neutre
+أريد تغيير عنوان التسليم.,ar,neutre
+لم يصل طلبي بعد، هذا غير مقبول.,ar,negatif
+تم خصم المبلغ مرتين وأطلب استرداد أموالي فورا.,ar,negatif
+المنتج مكسور ولا أحد يرد على الهاتف.,ar,negatif
+أنا مستاء جدا من الجودة.,ar,negatif
+حسابي محظور منذ أسبوع والأمر عاجل.,ar,negatif
+"Muchas gracias, el servicio fue excelente y muy rápido.",es,positif
+Estoy muy contento con mi pedido.,es,positif
+"El producto es de gran calidad, lo recomiendo.",es,positif
+Su agente fue muy amable y resolvió todo.,es,positif
+"El paquete llegó antes de tiempo, perfecto.",es,positif
+¿Cuáles son los horarios de apertura de la tienda?,es,neutre
+"Por favor, envíenme la factura del mes pasado.",es,neutre
+Hice un pedido el martes por la tarde.,es,neutre
+¿Este modelo está disponible en azul?,es,neutre
+Quisiera cambiar mi dirección de entrega.,es,neutre
+"Mi pedido todavía no ha llegado, es inaceptable.",es,negatif
+Me han cobrado dos veces y exijo un reembolso inmediatamente.,es,negatif
+El artículo está roto y nadie contesta al teléfono.,es,negatif
+Muy decepcionado con la calidad.,es,negatif
+"Mi cuenta está bloqueada desde hace una semana, es urgente.",es,negatif
